@@ -1,0 +1,31 @@
+﻿
+@model IEnumerable<StudentManageApp.Models.Entities.Student>
+
+
+
+@{
+	ViewData["Title"] = "Student List";
+}
+<h2>Studnet List</h2>
+
+<a asp-action="Create" class="btn btn-primary">Add New Student</a>
+<table class="table table-bordered mt-3">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.StudentId</td>
+                <td>@student.Name</td>
+                <td>@student.Email</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
