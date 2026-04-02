@@ -487,3 +487,5 @@ wwwroot/
 
 # Ignore development config
 appsettings.Development.json
+
+appsettings.json/
