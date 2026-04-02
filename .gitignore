@@ -1,0 +1,37 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet
+packages/
+*.nupkg
+
+# Environment files
+.env
+
+appsettings.json
+
+appsettings.Development.json
+
+node_modules/
+wwwroot/
+wwwroot/lib/
+
+*.db
